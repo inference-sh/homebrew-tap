@@ -1,25 +1,25 @@
 class Belt < Formula
   desc "CLI for inference.sh — run AI apps, manage skills, connect MCP servers"
   homepage "https://inference.sh"
-  version "1.29.23"
+  version "1.29.24"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://dist.inference.sh/cli/v1.29.23/inferencesh-cli-v1.29.23-darwin-arm64.tar.gz"
-      sha256 "e13dcb45242c04f316cc7f5ed82f6b9d6066f0751a00f312ac877a84a0914332"
+      url "https://dist.inference.sh/cli/v1.29.24/inferencesh-cli-v1.29.24-darwin-arm64.tar.gz"
+      sha256 "d46af63bfd7af8c61207635d156cee9052be92e0260226f41200b3bd087cc2ff"
     else
-      url "https://dist.inference.sh/cli/v1.29.23/inferencesh-cli-v1.29.23-darwin-amd64.tar.gz"
-      sha256 "57efed175e528e596d442b6c6f932ae1c1037f9d88ce8c098d6479a7f241e0ae"
+      url "https://dist.inference.sh/cli/v1.29.24/inferencesh-cli-v1.29.24-darwin-amd64.tar.gz"
+      sha256 "4b23d531123dc371981ae0e57016efd3e5148b832e0fb0aaa1f5188ecb6966e1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://dist.inference.sh/cli/v1.29.23/inferencesh-cli-v1.29.23-linux-arm64.tar.gz"
-      sha256 "dc15e4c39ac9a3fb58da2965f7e1ad63c39002b0cecbc0a09d1c83943b0bc629"
+      url "https://dist.inference.sh/cli/v1.29.24/inferencesh-cli-v1.29.24-linux-arm64.tar.gz"
+      sha256 "cd36677eaae22d37780b5db358797cb796af9dfd54b9f8546aa1e178dc4a0ef8"
     else
-      url "https://dist.inference.sh/cli/v1.29.23/inferencesh-cli-v1.29.23-linux-amd64.tar.gz"
-      sha256 "e988437f8e53f4c1536c5d84e462a65c5224c5b74852ace0ebdd998a148ff683"
+      url "https://dist.inference.sh/cli/v1.29.24/inferencesh-cli-v1.29.24-linux-amd64.tar.gz"
+      sha256 "023088bc4ff5dc3a5af0e594352aaa880ca32c93666b96c93e36263db819a96a"
     end
   end
 
