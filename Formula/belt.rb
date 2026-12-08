@@ -26,6 +26,7 @@ class Belt < Formula
   def install
     binary = Dir["inferencesh-cli-*"].first
     bin.install binary => "belt"
+    bin.install_symlink "belt" => "maku"
     bin.install_symlink "belt" => "infsh"
     bin.install_symlink "belt" => "inferencesh"
   end
